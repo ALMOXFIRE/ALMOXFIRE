@@ -1,0 +1,9 @@
+ALMOXFIRE - VERSAO CONSOLIDADA
+
+1) Extraia este ZIP.
+2) Abra a pasta extraida.
+3) Clique duas vezes em INICIAR_ALMOXFIRE.bat.
+4) O sistema abre no navegador.
+
+Esta entrega consolida a base atual do ALMOXFIRE para a reuniao.
+Nao altere os arquivos manualmente.

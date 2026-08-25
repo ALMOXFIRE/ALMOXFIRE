@@ -1,0 +1,22 @@
+ALMOXFIRE — RELATÓRIO DE TESTES DA V3
+
+RESULTADO:
+- PASSOU: Arquivos principais — index.html, app.js e style.css presentes.
+- PASSOU: Inicialização — HTML referencia CSS e JavaScript.
+- PASSOU: Estrutura de dados — Banco local contém as coleções principais.
+- PASSOU: Cadastros — CRUD genérico implementado.
+- PASSOU: Entradas — Entrada aumenta o estoque.
+- PASSOU: Saídas — Saída valida estoque insuficiente e baixa saldo.
+- PASSOU: Devoluções — Devolução repõe saldo.
+- PASSOU: Transferências — Transferência valida saldo e baixa estoque geral.
+- PASSOU: Requisições — Requisição pode ser criada e atendida.
+- PASSOU: FVM/FVS — Fichas possuem criação e listagem.
+- PASSOU: Relatórios — Relatórios principais presentes.
+- PASSOU: Fornecedores — Cadastro e relatório de fornecedores presentes.
+- PASSOU: Backup — Backup JSON implementado.
+- PASSOU: Restauração — Restauração JSON implementada.
+- PASSOU: Impressão — Botão de impressão presente.
+- FALHOU: Saldo por obra — Transferências registram origem/destino, mas o saldo do material continua em um único campo m.estoque.
+- FALHOU: Transferência para destino — saveTransfer() reduz o saldo geral e não credita saldo específico na obra destino.
+- FALHOU: Filtro de obra no estoque — A função estoque() declara filtro de obra, mas usa `filter(m=>!obraId()||true)`, que não filtra por obra.
+- ATENÇÃO: Autorização/perfis — Usuários têm perfil cadastrado, mas não há controle de permissões aplicado às ações.

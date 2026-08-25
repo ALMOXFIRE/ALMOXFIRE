@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ALMOXFIRE — Gestão de Almoxarifado</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <div class="brand"><div class="brand-mark">AF</div><div><b>ALMOXFIRE</b><small>Gestão de Almoxarifado</small></div></div>
+  <nav id="menu">
+    <div class="group">GERAL</div>
+    <button data-page="dashboard" class="active">⌂ <span>Painel</span></button>
+    <button data-page="obras">▣ <span>Obras</span></button>
+    <button data-page="materiais">▤ <span>Materiais</span></button>
+    <button data-page="fornecedores">▥ <span>Fornecedores</span></button>
+    <div class="group">MOVIMENTAÇÃO</div>
+    <button data-page="entradas">＋ <span>Entradas</span></button>
+    <button data-page="saidas">− <span>Saídas</span></button>
+    <button data-page="devolucoes">↩ <span>Devoluções</span></button>
+    <button data-page="transferencias">⇄ <span>Transferências</span></button>
+    <button data-page="estoque">▦ <span>Estoque</span></button>
+    <div class="group">ATENDIMENTO</div>
+    <button data-page="requisicoes">☷ <span>Requisições</span></button>
+    <button data-page="fvm">▤ <span>FVM</span></button>
+    <button data-page="fvs">▤ <span>FVS</span></button>
+    <button data-page="relatorios">▤ <span>Relatórios</span></button>
+    <button data-page="usuarios">♟ <span>Usuários</span></button>
+    <div class="group">SISTEMA</div>
+    <button data-page="configuracoes">⚙ <span>Configurações</span></button>
+  </nav>
+</aside>
+<main class="main">
+<header class="topbar">
+  <div><h1 id="title">Painel</h1><p id="subtitle">Visão geral do almoxarifado</p></div>
+  <div class="top-actions">
+    <select id="obraAtiva"><option value="">Todas as obras</option></select>
+    <button id="searchBtn">⌕ Buscar</button>
+    <button onclick="window.print()">▣ Imprimir</button>
+    <button id="backupBtn">↓ Backup</button>
+    <button id="restoreBtn">↑ Restaurar</button>
+    <input id="restoreInput" type="file" accept=".json" hidden>
+  </div>
+</header>
+<section id="content"></section>
+<footer>ALMOXFIRE DEFINITIVO • Controle local • Todos os movimentos registrados no histórico</footer>
+</main>
+</div>
+<div id="toast"></div>
+<script src="app.js?v=fix1"></script>
+<script src="multiusuario.js?v=4"></script></body>
+</html>

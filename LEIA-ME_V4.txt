@@ -1,0 +1,8 @@
+ALMOXFIRE V4 MULTIUSUÁRIO
+
+Acesso inicial:
+ADMIN: admin / admin123
+ALMOX: almox / almox123
+CONSULTA: consulta / consulta123
+
+Esta versão preserva a V3 corrigida e acrescenta login/sessão local. Para vários computadores compartilharem a mesma base em tempo real, ainda será necessária a etapa de servidor/banco centralizado.
